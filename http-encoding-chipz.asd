@@ -1,7 +1,7 @@
 (defsystem "http-encoding-chipz"
   :version "0.1.2"
   :description "gzip/deflate Content-Encoding adapter over compression-protocol"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("http-protocol" (:version "compression-protocol" "0.6.0")
                (:version "compression-backend-chipz" "0.4.0"))
