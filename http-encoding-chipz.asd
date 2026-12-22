@@ -1,10 +1,10 @@
 (defsystem "http-encoding-chipz"
-  :version "0.1.2"
+  :version "0.1.3"
   :description "gzip/deflate Content-Encoding adapter over compression-protocol"
   :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("http-protocol" (:version "compression-protocol" "0.6.0")
-               (:version "compression-backend-chipz" "0.4.0"))
+               (:version "compression-backend-chipz" "0.6.1"))
 
   :serial t
   :pathname "src"
