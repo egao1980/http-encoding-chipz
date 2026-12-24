@@ -13,7 +13,7 @@
   :in-order-to ((test-op (test-op "http-encoding-chipz/tests"))))
 
 (defsystem "http-encoding-chipz/tests"
-  :depends-on ("http-encoding-chipz" "http-protocol/conformance" "compression-protocol/testing" "rove")
+  :depends-on ("http-encoding-chipz" "http-protocol/conformance" "compression-protocol/testing" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
